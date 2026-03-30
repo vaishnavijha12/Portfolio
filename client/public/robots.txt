@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vaishnavijha12.github.io/sitemap.xml
+Host: https://vaishnavijha12.github.io
